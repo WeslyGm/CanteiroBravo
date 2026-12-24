@@ -2,7 +2,7 @@ CANTEIRO BRAVO - créditos dos itens de terceiros. O código do jogo é próprio
 
 Modelos 3D de vinish.dev, licença CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 Fonte: https://vinish.dev/free-3d-models/  (o crédito aparece na tela do jogo)
-  assets/            Tracked Excavator, Bulldozer, Wheel Loader, Tipper Dump Truck
+  assets/            Tracked Excavator, Bulldozer, Wheel Loader
   assets/veiculos/   Pickup Truck 01, Rally Car 01, Tipper Truck, Tractor
   assets/maquinas/   Road Roller, Site Fence, Portable Toilet, Skip, Steel Beams
   assets/carros/     Sedan 01, Taxi 01, Hatchback 01, City Bus 01, SUV 01
@@ -17,6 +17,7 @@ Janela do .exe: Microsoft Edge WebView2 SDK, licença em exe/WebView2-LICENSE.tx
 Personagem: feita por código neste jogo (personagem.js e escultura.js; assets/operadora.bin é ela já pronta).
 Trator de lâmina, carregadeira e escavadeira: a forma que se vê é própria (modelos.js); dos modelos de vinish.dev
   ficaram as medidas, os eixos e os pistões.
+Caminhão articulado: feito inteiro por código neste jogo (caminhao.js).
 
 Sons: BigSoundBank, de Joseph Sardin, CC0 (uso comercial liberado), https://bigsoundbank.com
   assets/sons/   motor_lento (gravação 2147), motor_medio e motor_forte (2149), caminhao (1145), mata (0100),
